@@ -37,19 +37,19 @@
     "perf:profile": "node tests/tools/profile-startup.mjs"
   },
   "dependencies": {
-    "framer-motion": "^14.0.0",
-    "next": "16.3.8",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "three": "^0.186.1"
+    "framer-motion": "^14.14.0",
+    "next": "16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.10.0",
     "@playwright/test": "^1.55.0",
     "@types/node": "^22.0.0",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.0",
-    "@types/three": "^0.186.0",
+    "@types/three": "^0.187.0",
     "lighthouse": "^13.0.0",
     "oxfmt": "^0.71.0",
     "oxlint": "^1.86.0",
